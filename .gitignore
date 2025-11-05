@@ -1,0 +1,10 @@
+/bin/ 
+/obj/ 
+/.vs/ 
+/.idea/ 
+/.user 
+*.user 
+*.suo 
+*.cache 
+*.docstates 
+*.csproj.user 
